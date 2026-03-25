@@ -1,0 +1,14 @@
+@import './tokens.css';
+@import './base.css';
+@import './components.css';
+@import './animations.css';
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-main {
+  flex: 1;
+}
